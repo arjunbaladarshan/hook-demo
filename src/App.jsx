@@ -11,6 +11,8 @@ import CallbackDemo from "./CallbackDemo";
 import RefDemo from "./RefDemo";
 import TransitionDemo from "./TransitionDemo";
 import DefferedDemo from "./DefferedDemo";
+import ImerativeDemo from "./ImerativeDemo";
+import OptimisticDemo from "./OptimisticDemo";
 
 function App() {
   return (
@@ -24,6 +26,8 @@ function App() {
           <Route path="/ref" element={<RefDemo />} />
           <Route path="/transition" element={<TransitionDemo />} />
           <Route path="/defer" element={<DefferedDemo />} />
+          <Route path="/imperative" element={<ImerativeDemo />} />
+          <Route path="/optimistic" element={<OptimisticDemo />} />
         </Routes>
       </BrowserRouter>
     </>
