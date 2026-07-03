@@ -13,6 +13,8 @@ import TransitionDemo from "./TransitionDemo";
 import DefferedDemo from "./DefferedDemo";
 import ImerativeDemo from "./ImerativeDemo";
 import OptimisticDemo from "./OptimisticDemo";
+import FormStatus from "./FormStatus";
+import ReducerDemo from "./ReducerDemo";
 
 function App() {
   return (
@@ -28,6 +30,7 @@ function App() {
           <Route path="/defer" element={<DefferedDemo />} />
           <Route path="/imperative" element={<ImerativeDemo />} />
           <Route path="/optimistic" element={<OptimisticDemo />} />
+          <Route path="/reducerdemo" element={<ReducerDemo />} />
         </Routes>
       </BrowserRouter>
     </>
